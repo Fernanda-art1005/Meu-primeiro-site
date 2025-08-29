@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #b37fc0;
+}
+
+header {
+    text-align: center;
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 51px;
+    margin-bottom: 29px;
+}
+
+section {
+    background-color: rgb(218, 213, 218);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgb(0, 0, 0);
+}
